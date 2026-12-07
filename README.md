@@ -11,6 +11,7 @@ uv venv
 uv pip install -r .\requirements.txt
 # skip this next line if you don't want to build an .exe with pyinstaller
 uv pip install pyinstaller
+pyinstaller .\profileswitchqmk.py
 .\dist\profileswitchqmk\profileswitchqmk.exe
 
 ```
